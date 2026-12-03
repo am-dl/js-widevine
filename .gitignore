@@ -1,0 +1,6 @@
+node_modules/
+*.wvd
+*.pem
+device_*
+.DS_Store
+test/

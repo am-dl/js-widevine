@@ -1,0 +1,21 @@
+{
+  "name": "js-widevine",
+  "version": "0.1.0",
+  "description": "pywidevine ported to JavaScript for Node.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./pssh": "./src/pssh.mjs",
+    "./device": "./src/device.mjs",
+    "./cdm": "./src/cdm.mjs"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "GPL-3.0-only"
+}
